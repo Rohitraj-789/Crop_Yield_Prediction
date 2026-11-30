@@ -9,7 +9,7 @@
 ![XGBoost](https://img.shields.io/badge/Model-XGBRegressor-059669)
 ![Architecture](https://img.shields.io/badge/Deployment-Static_GitHub_Pages-181717?logo=github)
 
-**[🚀 Launch Live Interactive Dashboard](https://abhi-shek-010.github.io/Crop-Yield-Prediction/)**
+**[🚀 Launch Live Interactive Dashboard](https://rohitraj-789.github.io/Crop_Yield_Prediction/)**
 
 </div>
 
